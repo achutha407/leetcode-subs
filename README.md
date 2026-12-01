@@ -93,6 +93,7 @@ Understand the approach, trade-offs, and edge cases before using anything here.
 ## Math
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/achutha407/leetcode-subs/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/achutha407/leetcode-subs/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/achutha407/leetcode-subs/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/achutha407/leetcode-subs/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
@@ -132,6 +133,7 @@ Understand the approach, trade-offs, and edge cases before using anything here.
 ## Binary Search Tree
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/achutha407/leetcode-subs/tree/master/1201-ugly-number-iii) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/achutha407/leetcode-subs/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/achutha407/leetcode-subs/tree/master/2089-find-target-indices-after-sorting-array) |
 | [3934-smallest-unique-subarray](https://github.com/achutha407/leetcode-subs/tree/master/3934-smallest-unique-subarray) |
@@ -142,6 +144,7 @@ Understand the approach, trade-offs, and edge cases before using anything here.
 ## Combinatorics
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/achutha407/leetcode-subs/tree/master/1201-ugly-number-iii) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/achutha407/leetcode-subs/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 ## Binary Tree
 |  |
@@ -276,6 +279,7 @@ Understand the approach, trade-offs, and edge cases before using anything here.
 ## Number Theory
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/achutha407/leetcode-subs/tree/master/1201-ugly-number-iii) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/achutha407/leetcode-subs/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Rolling Hash
 |  |
@@ -289,4 +293,20 @@ Understand the approach, trade-offs, and edge cases before using anything here.
 |  |
 | ------- |
 | [3934-smallest-unique-subarray](https://github.com/achutha407/leetcode-subs/tree/master/3934-smallest-unique-subarray) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/achutha407/leetcode-subs/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/achutha407/leetcode-subs/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/achutha407/leetcode-subs/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/achutha407/leetcode-subs/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
