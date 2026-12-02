@@ -32,6 +32,7 @@ Understand the approach, trade-offs, and edge cases before using anything here.
 ## Array
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/achutha407/leetcode-subs/tree/master/1202-smallest-string-with-swaps) |
 | [1267-count-servers-that-communicate](https://github.com/achutha407/leetcode-subs/tree/master/1267-count-servers-that-communicate) |
 | [1352-product-of-the-last-k-numbers](https://github.com/achutha407/leetcode-subs/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/achutha407/leetcode-subs/tree/master/1357-apply-discount-every-n-orders) |
@@ -62,6 +63,7 @@ Understand the approach, trade-offs, and edge cases before using anything here.
 ## Hash Table
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/achutha407/leetcode-subs/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/achutha407/leetcode-subs/tree/master/1357-apply-discount-every-n-orders) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/achutha407/leetcode-subs/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/achutha407/leetcode-subs/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
@@ -84,6 +86,7 @@ Understand the approach, trade-offs, and edge cases before using anything here.
 ## Sorting
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/achutha407/leetcode-subs/tree/master/1202-smallest-string-with-swaps) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/achutha407/leetcode-subs/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/achutha407/leetcode-subs/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/achutha407/leetcode-subs/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
@@ -127,6 +130,7 @@ Understand the approach, trade-offs, and edge cases before using anything here.
 ## Union-Find
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/achutha407/leetcode-subs/tree/master/1202-smallest-string-with-swaps) |
 | [1267-count-servers-that-communicate](https://github.com/achutha407/leetcode-subs/tree/master/1267-count-servers-that-communicate) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/achutha407/leetcode-subs/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/achutha407/leetcode-subs/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
@@ -162,6 +166,7 @@ Understand the approach, trade-offs, and edge cases before using anything here.
 ## String
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/achutha407/leetcode-subs/tree/master/1202-smallest-string-with-swaps) |
 | [1927-sum-game](https://github.com/achutha407/leetcode-subs/tree/master/1927-sum-game) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/achutha407/leetcode-subs/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/achutha407/leetcode-subs/tree/master/2243-calculate-digit-sum-of-a-string) |
@@ -179,6 +184,7 @@ Understand the approach, trade-offs, and edge cases before using anything here.
 ## Depth-First Search
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/achutha407/leetcode-subs/tree/master/1202-smallest-string-with-swaps) |
 | [1267-count-servers-that-communicate](https://github.com/achutha407/leetcode-subs/tree/master/1267-count-servers-that-communicate) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/achutha407/leetcode-subs/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/achutha407/leetcode-subs/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
@@ -186,6 +192,7 @@ Understand the approach, trade-offs, and edge cases before using anything here.
 ## Breadth-First Search
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/achutha407/leetcode-subs/tree/master/1202-smallest-string-with-swaps) |
 | [1267-count-servers-that-communicate](https://github.com/achutha407/leetcode-subs/tree/master/1267-count-servers-that-communicate) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/achutha407/leetcode-subs/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Matrix
