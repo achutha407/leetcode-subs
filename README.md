@@ -43,6 +43,7 @@ Understand the approach, trade-offs, and edge cases before using anything here.
 | [2097-valid-arrangement-of-pairs](https://github.com/achutha407/leetcode-subs/tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/achutha407/leetcode-subs/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/achutha407/leetcode-subs/tree/master/2295-replace-elements-in-an-array) |
+| [2301-match-substring-after-replacement](https://github.com/achutha407/leetcode-subs/tree/master/2301-match-substring-after-replacement) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/achutha407/leetcode-subs/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/achutha407/leetcode-subs/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/achutha407/leetcode-subs/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
@@ -69,6 +70,7 @@ Understand the approach, trade-offs, and edge cases before using anything here.
 | [1202-smallest-string-with-swaps](https://github.com/achutha407/leetcode-subs/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/achutha407/leetcode-subs/tree/master/1357-apply-discount-every-n-orders) |
 | [2295-replace-elements-in-an-array](https://github.com/achutha407/leetcode-subs/tree/master/2295-replace-elements-in-an-array) |
+| [2301-match-substring-after-replacement](https://github.com/achutha407/leetcode-subs/tree/master/2301-match-substring-after-replacement) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/achutha407/leetcode-subs/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/achutha407/leetcode-subs/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/achutha407/leetcode-subs/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -176,6 +178,7 @@ Understand the approach, trade-offs, and edge cases before using anything here.
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/achutha407/leetcode-subs/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/achutha407/leetcode-subs/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/achutha407/leetcode-subs/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2301-match-substring-after-replacement](https://github.com/achutha407/leetcode-subs/tree/master/2301-match-substring-after-replacement) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/achutha407/leetcode-subs/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/achutha407/leetcode-subs/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/achutha407/leetcode-subs/tree/master/3561-resulting-string-after-adjacent-removals) |
@@ -355,4 +358,8 @@ Understand the approach, trade-offs, and edge cases before using anything here.
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/achutha407/leetcode-subs/tree/master/2097-valid-arrangement-of-pairs) |
+## String Matching
+|  |
+| ------- |
+| [2301-match-substring-after-replacement](https://github.com/achutha407/leetcode-subs/tree/master/2301-match-substring-after-replacement) |
 <!---LeetCode Topics End-->
