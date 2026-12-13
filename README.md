@@ -174,6 +174,7 @@ Understand the approach, trade-offs, and edge cases before using anything here.
 |  |
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/achutha407/leetcode-subs/tree/master/1202-smallest-string-with-swaps) |
+| [1844-replace-all-digits-with-characters](https://github.com/achutha407/leetcode-subs/tree/master/1844-replace-all-digits-with-characters) |
 | [1927-sum-game](https://github.com/achutha407/leetcode-subs/tree/master/1927-sum-game) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/achutha407/leetcode-subs/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/achutha407/leetcode-subs/tree/master/2124-check-if-all-as-appears-before-all-bs) |
