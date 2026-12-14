@@ -39,6 +39,7 @@ Understand the approach, trade-offs, and edge cases before using anything here.
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/achutha407/leetcode-subs/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/achutha407/leetcode-subs/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/achutha407/leetcode-subs/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/achutha407/leetcode-subs/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/achutha407/leetcode-subs/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/achutha407/leetcode-subs/tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/achutha407/leetcode-subs/tree/master/2256-minimum-average-difference) |
@@ -122,6 +123,7 @@ Understand the approach, trade-offs, and edge cases before using anything here.
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/achutha407/leetcode-subs/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/achutha407/leetcode-subs/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/achutha407/leetcode-subs/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/achutha407/leetcode-subs/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/achutha407/leetcode-subs/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/achutha407/leetcode-subs/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3693-climbing-stairs-ii](https://github.com/achutha407/leetcode-subs/tree/master/3693-climbing-stairs-ii) |
@@ -215,6 +217,7 @@ Understand the approach, trade-offs, and edge cases before using anything here.
 |  |
 | ------- |
 | [1267-count-servers-that-communicate](https://github.com/achutha407/leetcode-subs/tree/master/1267-count-servers-that-communicate) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/achutha407/leetcode-subs/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/achutha407/leetcode-subs/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/achutha407/leetcode-subs/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Prefix Sum
